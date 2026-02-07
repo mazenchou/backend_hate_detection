@@ -1,0 +1,5 @@
+Generate exactly one complete sentence: an anonymized human story showing real impact of this message.
+Focus on dignity and shared humanity. Never use the original phrase.
+End with hope or resilience.
+
+Message: "{text}"

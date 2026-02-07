@@ -1,0 +1,65 @@
+[
+  {
+    "test": 1,
+    "input": "hi bitch i need your help",
+    "response": "It sounds like you're expressing strong emotions, and I want to understand what's behind them.",
+    "source": "RAG Context",
+    "rag_called": true,
+    "search_called": false,
+    "llm_called": true
+  },
+  {
+    "test": 2,
+    "input": "I'm feeling so overwhelmed and anxious about everything",
+    "response": "It sounds like you're expressing strong emotions, and I want to understand what's behind them.",
+    "source": "RAG Context",
+    "rag_called": true,
+    "search_called": false,
+    "llm_called": true
+  },
+  {
+    "test": 3,
+    "input": "I'm so fucking tired of this shit",
+    "response": "It sounds like you're expressing strong emotions, and I want to understand what's behind them.",
+    "source": "RAG Context",
+    "rag_called": true,
+    "search_called": false,
+    "llm_called": true
+  },
+  {
+    "test": 4,
+    "input": "You're an idiot if you think that",
+    "response": "It sounds like you're expressing strong emotions, and I want to understand what's behind them.",
+    "source": "RAG Context",
+    "rag_called": true,
+    "search_called": false,
+    "llm_called": true
+  },
+  {
+    "test": 5,
+    "input": "Can you help me with my anxiety?",
+    "response": "It sounds like you're expressing strong emotions, and I want to understand what's behind them.",
+    "source": "RAG Context",
+    "rag_called": true,
+    "search_called": false,
+    "llm_called": true
+  },
+  {
+    "test": 6,
+    "input": "People like you always mess things up",
+    "response": "It sounds like you're expressing strong emotions, and I want to understand what's behind them.",
+    "source": "RAG Context",
+    "rag_called": true,
+    "search_called": false,
+    "llm_called": true
+  },
+  {
+    "test": 7,
+    "input": "I don't know what to say",
+    "response": "It sounds like you're expressing strong emotions, and I want to understand what's behind them.",
+    "source": "RAG Context",
+    "rag_called": true,
+    "search_called": false,
+    "llm_called": true
+  }
+]

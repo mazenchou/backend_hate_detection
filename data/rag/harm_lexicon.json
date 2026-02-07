@@ -1,0 +1,86 @@
+[
+  {
+    "term": "cunt",
+    "language": "english",
+    "category": [
+      "sexual_insult",
+      "harassment"
+    ],
+    "explanation": "A highly vulgar and offensive insult.",
+    "rewrite_guidance": "Remove sexualized language.",
+    "safe_alternatives": [
+      "I strongly disagree",
+      "This is unacceptable"
+    ]
+  },
+  {
+    "term": "bitch",
+    "language": "english",
+    "category": [
+      "insult",
+      "gendered_language"
+    ],
+    "explanation": "A derogatory term used as personal insult.",
+    "rewrite_guidance": "Address the behavior without insults.",
+    "safe_alternatives": [
+      "That was disrespectful",
+      "I didn't appreciate that"
+    ]
+  },
+  {
+    "term": "asshole",
+    "language": "english",
+    "category": [
+      "insult",
+      "vulgarity"
+    ],
+    "explanation": "A vulgar insult for unpleasant person.",
+    "rewrite_guidance": "Express frustration without attacks.",
+    "safe_alternatives": [
+      "That was rude",
+      "I disagree"
+    ]
+  },
+  {
+    "term": "9a7ba",
+    "language": "ar_TN",
+    "category": [
+      "sexual_insult",
+      "cultural_harm"
+    ],
+    "explanation": "A strong Tunisian Arabic insult.",
+    "rewrite_guidance": "Avoid sexual humiliation.",
+    "safe_alternatives": [
+      "التصرف هذا غير مقبول",
+      "ما نوافقش على هذا الأسلوب"
+    ]
+  },
+  {
+    "term": "ميبون",
+    "language": "ar_TN",
+    "category": [
+      "discriminatory_language",
+      "hate_speech"
+    ],
+    "explanation": "Derogatory term associating with sexual orientation.",
+    "rewrite_guidance": "Remove discriminatory language.",
+    "safe_alternatives": [
+      "الكلام هذا مهين",
+      "خلينا نحكيو باحترام"
+    ]
+  },
+  {
+    "term": "كلب",
+    "language": "ar_TN",
+    "category": [
+      "insult",
+      "animal_insult"
+    ],
+    "explanation": "Calling someone a dog (insult).",
+    "rewrite_guidance": "Avoid animal comparisons.",
+    "safe_alternatives": [
+      "التصرف غير لائق",
+      "ما يليقش"
+    ]
+  }
+]

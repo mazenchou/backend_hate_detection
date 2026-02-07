@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+groq
+python-dotenv 
+langgraph 
+chromadb
+sklearn
+numpy
+pathlib
